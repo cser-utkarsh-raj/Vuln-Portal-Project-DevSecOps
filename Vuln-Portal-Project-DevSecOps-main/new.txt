@@ -1,0 +1,1 @@
+docker run --rm -e SONAR_HOST_URL="http://host.docker.internal:9000" -e SONAR_TOKEN="sqp_ee89ae22a0c4815e9711e749b766d93dad34e368" -v "%cd%:/usr/src" sonarsource/sonar-scanner-cli -Dsonar.projectKey=vulnportal
